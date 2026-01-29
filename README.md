@@ -1,6 +1,8 @@
 # 年会抽奖系统
 
 一个简单易用的本地年会抽奖系统，使用浏览器即可运行。支持导入Excel人员名单、配置奖品、随机抽奖、导出中奖结果等功能。
+<img width="2400" height="1340" alt="image" src="https://github.com/user-attachments/assets/29715136-a330-4f34-8f0d-fe75b37dda44" />
+
 
 ## 功能特点
 
